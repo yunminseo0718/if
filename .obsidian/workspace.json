@@ -1,0 +1,239 @@
+{
+  "main": {
+    "id": "5cdb1dd135a875c3",
+    "type": "split",
+    "children": [
+      {
+        "id": "8b51a580ab2656a6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f617e283ed651bbf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "마탑/마탑주-시안.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "마탑주-시안"
+            }
+          },
+          {
+            "id": "81aa7e41bf402e2c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "혁명군/수장-혁.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "수장-혁"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d3600ff8cff15b1d",
+    "type": "split",
+    "children": [
+      {
+        "id": "92035b90cccd31a7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f93820d40eca2390",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "파일 탐색기"
+            }
+          },
+          {
+            "id": "fe1052f5c6bdc645",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "검색"
+            }
+          },
+          {
+            "id": "3096582d5f65ae26",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "북마크"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "21ed2f1f4d5d9817",
+    "type": "split",
+    "children": [
+      {
+        "id": "b8f7698c594e098b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "17214cefd3724aa8",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "백링크"
+            }
+          },
+          {
+            "id": "d323249cbc1c1895",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "나가는 링크"
+            }
+          },
+          {
+            "id": "8e55aa02777cc73c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "태그"
+            }
+          },
+          {
+            "id": "ac800af0b1ddd241",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "모든 속성"
+            }
+          },
+          {
+            "id": "5a0e5c331dc565e4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "개요"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:빠른 전환기 열기": false,
+      "graph:그래프 뷰 열기": false,
+      "canvas:새 캔버스 만들기": false,
+      "daily-notes:오늘의 일일 노트 열기": false,
+      "templates:템플릿 삽입": false,
+      "command-palette:명령어 팔레트 열기": false,
+      "bases:새 베이스 생성하기": false
+    }
+  },
+  "active": "f93820d40eca2390",
+  "lastOpenFiles": [
+    "혁명군",
+    "마탑/마탑주-시안.md",
+    "혁명군/수장-혁.md",
+    "현자의 탑/수습-정비늘(엘프).md",
+    "현자의 탑/현자-하이호.md",
+    "백작/집사-로나.md",
+    "Pasted image 20260709081855.png",
+    "황실/황제-설탕.md",
+    "마계/마신-석신.md",
+    "Pasted image 20260708225708.png",
+    "마탑/법사-컴핏(마법진 전공, 엘프).md",
+    "북부대공/부인-레아.md",
+    "대공/부인-먕이.md",
+    "대공/집사-시로네.md",
+    "대공/대공-제로.md",
+    "대공/기사단장-밀러.md",
+    "대공/공자-홍삼.md",
+    "대공/공자-서누.md",
+    "대공/공자-라카.md",
+    "남작/집사-민팤.md",
+    "남작/음유시인-잉고.md",
+    "남작/남작-모카.md",
+    "마계/흡혈귀-글링.md",
+    "마계/집사-신하.md",
+    "마탑/법사-아이스탕(속성마법 전공).md",
+    "황실/황태자-곤뇬.md",
+    "아카데미/수석-레몬(마법진 전공).md",
+    "상단/호위총감(보안)-사토.md",
+    "마계",
+    "상단",
+    "무제 1.base",
+    "무제.base",
+    "대공",
+    "북부대공",
+    "마탑",
+    "남작",
+    "아카데미",
+    "황실"
+  ]
+}
